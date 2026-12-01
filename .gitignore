@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+respg/native/*.so
+neo4j/
+runs/
+figures/
+*.jobs

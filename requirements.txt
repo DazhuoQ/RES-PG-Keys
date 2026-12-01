@@ -1,0 +1,7 @@
+highspy==1.15.1
+ortools==9.15.6755
+PySCIPOpt==6.3.0
+numpy
+pandas
+neo4j==5.28.8
+matplotlib

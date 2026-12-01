@@ -156,3 +156,8 @@ All results in `results/` come from the native core in this repository,
 except Table 3, which was measured with an earlier build of it. The two
 differ only in how branching prices a group (Section 4.4), and every run of
 Table 3 returns the same optimum as the complete integer program.
+
+## License
+
+The code is under the MIT License (LICENSE). The datasets are not included;
+they keep the licenses of their sources.
